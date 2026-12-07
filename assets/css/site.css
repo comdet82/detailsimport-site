@@ -100,7 +100,7 @@ p{margin:0}
 section.s{padding:130px 0}
 
 /* Produits */
-.produits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.produits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .produits .prod .c{padding:26px}
 .produits .prod h3{font-size:clamp(24px,2.1vw,34px)}
 .prod{position:relative;border-radius:var(--r);overflow:hidden;background:var(--papier);color:var(--vert);display:grid;grid-template-rows:auto 1fr}
@@ -536,3 +536,10 @@ footer .haut{grid-template-columns:1.5fr repeat(4,1fr)}
 @media(max-width:520px){footer .haut{grid-template-columns:1fr}}
 
 @media(min-width:1001px){.frise.f3{grid-template-columns:repeat(3,1fr)}}
+
+/* visuel typographique en attendant une photo (gomme d'encens) */
+.ph-encens{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:radial-gradient(120% 90% at 30% 20%,#2B4A3F 0%,var(--vert) 55%,var(--nuit) 100%);color:var(--papier);text-align:center;overflow:hidden}
+.ph-encens::after{content:"";position:absolute;inset:16px;border:1px solid rgba(247,241,230,.16);border-radius:calc(var(--r) - 8px);pointer-events:none}
+.ph-encens .ph-mot{font-family:var(--serif);font-style:italic;font-size:clamp(44px,5vw,76px);line-height:1;color:var(--ambre-clair);letter-spacing:-.01em}
+.ph-encens .ph-sous{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(247,241,230,.7)}
+.produit-photo.produit-photo .ph-encens{width:100%;height:100%}
